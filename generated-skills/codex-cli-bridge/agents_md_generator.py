@@ -581,6 +581,8 @@ def main():
     import argparse
     from project_analyzer import ProjectAnalyzer
 
+import utils.transport
+import utils.session
     parser = argparse.ArgumentParser(description="Generate AGENTS.md")
     parser.add_argument(
         "--project-root",
